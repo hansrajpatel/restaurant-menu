@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff8f0;
+  color: #333;
+}
+
+header {
+  background-color: #d9534f;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav {
+  background-color: #f7d6d3;
+  padding: 0.5rem 0;
+  text-align: center;
+}
+
+nav ul.categories {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  gap: 1.5rem;
+  font-weight: bold;
+}
+
+nav ul.categories li a {
+  text-decoration: none;
+  color: #d9534f;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+nav ul.categories li a:hover,
+nav ul.categories li a:focus {
+  color: #b2403d;
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.menu-category {
+  margin-bottom: 3rem;
+}
+
+.menu-category h2 {
+  border-bottom: 2px solid #d9534f;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+  color: #a53c38;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px dotted #d9534f;
+}
+
+.menu-item h3 {
+  margin: 0;
+}
+
+.menu-item p {
+  margin: 0 1rem 0 0;
+  flex-grow: 1;
+  color: #6c4a45;
+}
+
+.price {
+  font-weight: bold;
+  color: #d9534f;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #f7d6d3;
+  color: #a53c38;
+  font-size: 0.9rem;
+}
